@@ -1,0 +1,1 @@
+"""Minimal cloud service starter."""
